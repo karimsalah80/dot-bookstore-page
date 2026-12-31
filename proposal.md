@@ -30,7 +30,7 @@ The live homepage was tested using Chrome Lighthouse in Incognito mode with the 
 
 ## 3. Goals
 
-- Maintain a Mobile Performance score of at least 90 after adding new features.
+- Maintain a Mobile Performance score of at least 90 and a Largest Contentful Paint (LCP) of 2.5 seconds or less after adding new features.
 - Maintain an Accessibility score of at least 95.
 - Achieve an SEO score of 100.
 
